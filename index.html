@@ -718,13 +718,6 @@
 
       const heroPhotoBox = document.getElementById("hero-photo-box");
       const firstPhoto = photos.find((p) => p.url);
-//      if (heroPhotoBox && firstPhoto) {
-//        heroPhotoBox.innerHTML = `<img src="${esc(firstPhoto.url)}" alt="${esc(firstPhoto.caption || "Фото")}" loading="eager" decoding="async">`;
-//        const img = heroPhotoBox.querySelector("img");
-//        img.addEventListener("error", () => {
-//          heroPhotoBox.innerHTML = `<span>📷 Фото работ</span>`;
-//        });
-//      }
 
       // Преимущества
       document.getElementById("features-list").innerHTML = (CONFIG.features || []).map((f) => `
